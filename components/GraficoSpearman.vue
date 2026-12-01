@@ -12,7 +12,7 @@ function build(t: Tema): ChartConfiguration {
     options: {
       plugins: { legend: { display: false } },
       scales: {
-        x: { ticks: { color: t.suave }, grid: { color: t.grade }, title: { display: true, text: 'RAI (índice de motivação)', color: t.suave } },
+        x: { ticks: { color: t.suave }, grid: { color: t.grade }, title: { display: true, text: 'RAI (índice de autonomia relativa)', color: t.suave } },
         y: { ticks: { color: t.suave }, grid: { color: t.grade }, title: { display: true, text: 'MET-min por semana (aparelho)', color: t.suave } },
       },
     },
