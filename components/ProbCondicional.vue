@@ -43,16 +43,16 @@ const notacao = computed(() => ({ todos: 'P(S)', alta: 'P(S | Alta)', naoAlta: '
 .kx-condicional { display: grid; gap: .9rem; }
 .botoes { display: flex; gap: .5rem; flex-wrap: wrap; }
 button { font-family: var(--kx-font-display); font-weight: 600; padding: .4rem .85rem; border-radius: 999px; border: 1px solid var(--kx-borda); background: transparent; color: var(--kx-text-soft); cursor: pointer; transition: all .2s; }
-button.ativo, button:hover { border-color: var(--kx-magenta); color: var(--kx-text); box-shadow: 0 0 16px color-mix(in srgb, var(--kx-magenta) 45%, transparent); }
+button.ativo, button:hover { border-color: var(--cor-azul); color: var(--kx-text); background: color-mix(in srgb, var(--cor-azul) 12%, transparent); }
 button:focus-visible { outline: 2px solid var(--kx-ciano); outline-offset: 2px; }
 .pontos { display: grid; grid-template-columns: repeat(9, 1fr); gap: .5rem; }
-.ponto { aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; font-size: .62rem; font-family: 'JetBrains Mono', monospace; border: 1px solid var(--kx-magenta); color: var(--kx-magenta); transition: opacity .3s, transform .3s, box-shadow .3s; }
-.ponto.s { border-color: var(--kx-ciano); color: var(--kx-bg); background: var(--kx-ciano); box-shadow: 0 0 12px color-mix(in srgb, var(--kx-ciano) 60%, transparent); }
+.ponto { aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; font-size: .62rem; font-family: 'JetBrains Mono', monospace; border: 1.5px solid var(--cor-negativa); color: var(--cor-negativa); transition: opacity .3s, transform .3s, box-shadow .3s; }
+.ponto.s { border-color: var(--cor-positiva); color: var(--cor-superficie); background: var(--cor-positiva); }
 .ponto.fora { opacity: .12; transform: scale(.8); box-shadow: none; }
 .legenda { display: flex; gap: 1.2rem; font-size: .8rem; color: var(--kx-text-muted); }
-.bola { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; border: 1px solid var(--kx-magenta); margin-right: .3rem; vertical-align: middle; }
-.bola.s { background: var(--kx-ciano); border-color: var(--kx-ciano); }
+.bola { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; border: 1.5px solid var(--cor-negativa); margin-right: .3rem; vertical-align: middle; }
+.bola.s { background: var(--cor-positiva); border-color: var(--cor-positiva); }
 .resultado { font-family: var(--kx-font-display); font-size: 1.5rem; color: var(--kx-text); }
-.resultado strong { color: var(--kx-ciano); }
-.notacao { color: var(--kx-magenta); }
+.resultado strong { color: var(--cor-azul); }
+.notacao { color: var(--cor-roxo); }
 </style>

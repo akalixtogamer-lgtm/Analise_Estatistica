@@ -8,7 +8,7 @@ function build(t: Tema): ChartConfiguration {
     type: 'doughnut',
     data: {
       labels: ['Alta (318)', 'Moderada (144)', 'Baixa (56)'],
-      datasets: [{ data: [n.alta, n.moderada, n.baixa], backgroundColor: [t.ciano, t.roxo, t.magenta], borderColor: t.escuro ? '#07050f' : '#fbf7ff', borderWidth: 4, hoverOffset: 12 }],
+      datasets: [{ data: [n.alta, n.moderada, n.baixa], backgroundColor: [t.alta, t.moderada, t.baixa], borderColor: t.superficie, borderWidth: 4, hoverOffset: 12 }],
     },
     options: { plugins: { legend: { position: 'bottom', labels: { color: t.texto } } }, cutout: '62%' },
   }

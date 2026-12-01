@@ -7,7 +7,7 @@ function build(t: Tema): ChartConfiguration {
   return {
     type: 'scatter',
     data: {
-      datasets: [{ label: 'Participantes', data: participantes.map(p => ({ x: p.rai, y: p.acelMet })), backgroundColor: t.ciano, borderColor: t.magenta, borderWidth: 1, pointRadius: 6, pointHoverRadius: 9 }],
+      datasets: [{ label: 'Participantes', data: participantes.map(p => ({ x: p.rai, y: p.acelMet })), backgroundColor: t.positiva, borderColor: t.superficie, borderWidth: 2, pointRadius: 6, pointHoverRadius: 9 }],
     },
     options: {
       plugins: { legend: { display: false } },

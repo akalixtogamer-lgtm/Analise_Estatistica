@@ -8,7 +8,7 @@ function build(t: Tema): ChartConfiguration {
     type: 'bar',
     data: {
       labels: ['Alta (n=255)', 'Moderada (n=109)', 'Baixa (n=30)'],
-      datasets: [{ label: 'Mediana do RAI', data: [7.25, 3.5, 3.13], backgroundColor: [t.ciano, t.roxo, t.magenta], borderRadius: 8 }],
+      datasets: [{ label: 'Mediana do RAI', data: [7.25, 3.5, 3.13], backgroundColor: [t.alta, t.moderada, t.baixa], borderRadius: 8 }],
     },
     options: {
       plugins: { legend: { display: false } },

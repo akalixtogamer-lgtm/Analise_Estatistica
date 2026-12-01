@@ -16,7 +16,7 @@ function build(t: Tema): ChartConfiguration {
       datasets: [{
         label: 'Declarado − medido (min/dia)',
         data: ordenados.map(p => p.dif),
-        backgroundColor: ordenados.map(p => (p.dif >= 0 ? t.ciano : t.magenta)),
+        backgroundColor: ordenados.map(p => (p.dif >= 0 ? t.positiva : t.negativa)),
         borderRadius: 4,
       }],
     },
