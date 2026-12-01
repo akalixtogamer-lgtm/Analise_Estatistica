@@ -3,27 +3,29 @@ import type { ChartConfiguration } from 'chart.js'
 import type { Tema } from '../composables/useTema'
 import { participantes } from '../data/estudo'
 
-const ordenados = [...participantes].sort((a, b) => (b.questMvpa - b.acelMvpa) - (a.questMvpa - a.acelMvpa))
+// Diferença = declarado − medido. Positivo: disse mais do que o aparelho mediu.
+const ordenados = [...participantes]
+  .map(p => ({ id: p.id, dif: Math.round((p.questMvpa - p.acelMvpa) * 10) / 10 }))
+  .sort((a, b) => b.dif - a.dif)
 
 function build(t: Tema): ChartConfiguration {
   return {
     type: 'bar',
     data: {
       labels: ordenados.map(p => p.id),
-      datasets: [
-        { label: 'Questionário (declarado)', data: ordenados.map(p => p.questMvpa), backgroundColor: t.azul },
-        { label: 'Acelerômetro (medido)', data: ordenados.map(p => p.acelMvpa), backgroundColor: t.laranja },
-      ],
+      datasets: [{
+        label: 'Declarado − medido (min/dia)',
+        data: ordenados.map(p => p.dif),
+        backgroundColor: ordenados.map(p => (p.dif >= 0 ? t.ciano : t.magenta)),
+        borderRadius: 4,
+      }],
     },
     options: {
-      plugins: { legend: { labels: { color: t.texto } } },
+      indexAxis: 'y',
+      plugins: { legend: { display: false } },
       scales: {
-        x: { ticks: { color: t.texto }, grid: { display: false } },
-        y: {
-          ticks: { color: t.texto },
-          grid: { color: t.grade },
-          title: { display: true, text: 'min/dia de atividade moderada a vigorosa', color: t.texto },
-        },
+        x: { ticks: { color: t.suave }, grid: { color: t.grade }, title: { display: true, text: 'declarado − medido (min/dia)', color: t.suave } },
+        y: { ticks: { color: t.suave, font: { size: 10 } }, grid: { display: false } },
       },
     },
   }
@@ -31,5 +33,5 @@ function build(t: Tema): ChartConfiguration {
 </script>
 
 <template>
-  <BaseChart :build="build" altura="330px" descricao="Barras comparando minutos por dia declarados no questionário e medidos pelo acelerômetro, para cada um dos 18 participantes" />
+  <BaseChart :build="build" altura="360px" descricao="Barras horizontais com a diferença entre o que cada participante declarou e o que o acelerômetro mediu: 13 positivas e 5 negativas" />
 </template>

@@ -7,13 +7,13 @@ function build(t: Tema): ChartConfiguration {
   return {
     type: 'scatter',
     data: {
-      datasets: [{ label: 'Participantes', data: participantes.map(p => ({ x: p.rai, y: p.acelMet })), backgroundColor: t.verde, pointRadius: 6 }],
+      datasets: [{ label: 'Participantes', data: participantes.map(p => ({ x: p.rai, y: p.acelMet })), backgroundColor: t.ciano, borderColor: t.magenta, borderWidth: 1, pointRadius: 6, pointHoverRadius: 9 }],
     },
     options: {
       plugins: { legend: { display: false } },
       scales: {
-        x: { ticks: { color: t.texto }, grid: { color: t.grade }, title: { display: true, text: 'RAI (índice de motivação)', color: t.texto } },
-        y: { ticks: { color: t.texto }, grid: { color: t.grade }, title: { display: true, text: 'MET-min por semana (acelerômetro)', color: t.texto } },
+        x: { ticks: { color: t.suave }, grid: { color: t.grade }, title: { display: true, text: 'RAI (índice de motivação)', color: t.suave } },
+        y: { ticks: { color: t.suave }, grid: { color: t.grade }, title: { display: true, text: 'MET-min por semana (aparelho)', color: t.suave } },
       },
     },
   }
@@ -21,5 +21,5 @@ function build(t: Tema): ChartConfiguration {
 </script>
 
 <template>
-  <BaseChart :build="build" altura="300px" descricao="Dispersão entre o índice de motivação RAI e os MET-minutos por semana medidos pelo acelerômetro, com tendência positiva" />
+  <BaseChart :build="build" altura="235px" descricao="Dispersão entre o índice de motivação RAI e os MET-minutos por semana medidos pelo acelerômetro, com tendência positiva" />
 </template>

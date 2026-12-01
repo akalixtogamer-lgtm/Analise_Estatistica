@@ -1,11 +1,13 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { onSlideEnter } from '@slidev/client'
 import { Chart, registerables } from 'chart.js'
 import type { ChartConfiguration } from 'chart.js'
 import { montarTema, reduzirMovimento, useTema } from '../composables/useTema'
 import type { Tema } from '../composables/useTema'
 
 Chart.register(...registerables)
+Chart.defaults.font.family = "'Inter', 'Segoe UI', system-ui, sans-serif"
 
 const props = defineProps<{
   build: (tema: Tema) => ChartConfiguration
@@ -24,13 +26,14 @@ function desenhar() {
   config.options = {
     responsive: true,
     maintainAspectRatio: false,
-    animation: reduzirMovimento() ? false : { duration: 900, easing: 'easeOutQuart' },
+    animation: reduzirMovimento() ? false : { duration: 1100, easing: 'easeOutQuart' },
     ...config.options,
   }
   grafico = new Chart(canvas.value, config)
 }
 
 onMounted(desenhar)
+onSlideEnter(desenhar) // a animação do gráfico recomeça sempre que o slide aparece
 watch(escuro, desenhar)
 onBeforeUnmount(() => grafico?.destroy())
 </script>
