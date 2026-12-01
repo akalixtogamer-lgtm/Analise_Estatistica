@@ -1,95 +1,195 @@
-/* Cores originais do site (tema claro e escuro) */
+/* =========================================================
+   Identidade: Scientific Editorial + Data Intelligence + Modern Technology
+   ========================================================= */
+
+/* ---------- Light mode ---------- */
 :root {
-  --cor-destaque: #2563eb;
-  --cor-alerta: #d97706;
-  --cor-ok: #059669;
-  --cor-borda: rgba(31, 41, 55, 0.15);
-  --cor-cartao: rgba(37, 99, 235, 0.06);
-  --cor-fundo: #ffffff;
-  --cor-texto: #1f2937;
-  --cor-suave: #6b7280;
+  --cor-fundo: #F8FAFC;
+  --cor-fundo-alt: #F1F5F9;
+  --cor-superficie: #FFFFFF;
+  --cor-superficie-elevada: #FFFFFF;
+  --cor-texto: #16324F;
+  --cor-suave: #64748B;
+  --cor-borda: #E2E8F0;
+  --cor-azul: #2563EB;
+  --cor-turquesa: #0D9488;
+  --cor-roxo: #7C3AED;
+  --cor-ciano: #0891B2;
+
+  /* linguagem dos dados */
+  --cor-alta: #0D9488;
+  --cor-moderada: #D97706;
+  --cor-baixa: #64748B;
+  --cor-positiva: #2563EB;
+  --cor-negativa: #DC6B65;
+
+  /* textura matemática (pontos do papel milimetrado) */
+  --cor-textura: rgba(22, 50, 79, 0.07);
 }
 
+/* ---------- Dark mode ---------- */
 .dark {
-  --cor-destaque: #60a5fa;
-  --cor-alerta: #fbbf24;
-  --cor-ok: #34d399;
-  --cor-borda: rgba(229, 231, 235, 0.2);
-  --cor-cartao: rgba(96, 165, 250, 0.1);
-  --cor-fundo: #121212;
-  --cor-texto: #e5e7eb;
-  --cor-suave: #9ca3af;
+  --cor-fundo: #101827;
+  --cor-fundo-alt: #142235;
+  --cor-superficie: #1B293B;
+  --cor-superficie-elevada: #243449;
+  --cor-texto: #F1F5F9;
+  --cor-suave: #A3B3C7;
+  --cor-borda: #334155;
+  --cor-azul: #60A5FA;
+  --cor-turquesa: #2DD4BF;
+  --cor-roxo: #A78BFA;
+  --cor-ciano: #22D3EE;
+
+  --cor-alta: #2DD4BF;
+  --cor-moderada: #FBBF24;
+  --cor-baixa: #94A3B8;
+  --cor-positiva: #60A5FA;
+  --cor-negativa: #F87171;
+
+  --cor-textura: rgba(163, 179, 199, 0.08);
 }
 
-/* Apelidos usados pelos componentes animados (apontam para as cores originais) */
+/* ---------- Escala de espaçamento (base 8px) ---------- */
+:root {
+  --esp-1: 4px;
+  --esp-2: 8px;
+  --esp-3: 16px;
+  --esp-4: 24px;
+  --esp-5: 32px;
+  --esp-6: 48px;
+  --esp-7: 64px;
+}
+
+/* Nomes antigos usados pelos componentes, apontando para a nova paleta */
 :root, .dark {
+  --cor-destaque: var(--cor-azul);
+  --cor-alerta: var(--cor-moderada);
+  --cor-ok: var(--cor-turquesa);
+  --cor-cartao: var(--cor-superficie);
   --kx-bg: var(--cor-fundo);
-  --kx-bg-elev: var(--cor-fundo);
+  --kx-bg-elev: var(--cor-fundo-alt);
   --kx-text: var(--cor-texto);
   --kx-text-soft: var(--cor-texto);
   --kx-text-muted: var(--cor-suave);
-  --kx-ciano: var(--cor-destaque);
-  --kx-magenta: var(--cor-alerta);
-  --kx-roxo: var(--cor-ok);
-  --kx-verde: var(--cor-ok);
-  --kx-ambar: var(--cor-alerta);
+  --kx-ciano: var(--cor-azul);
+  --kx-magenta: var(--cor-turquesa);
+  --kx-roxo: var(--cor-roxo);
+  --kx-verde: var(--cor-ciano);
+  --kx-ambar: var(--cor-moderada);
   --kx-borda: var(--cor-borda);
-  --kx-vidro: var(--cor-cartao);
+  --kx-vidro: var(--cor-superficie);
   --kx-font-display: inherit;
 }
 
+/* ---------- Layout dos slides ---------- */
 .slidev-layout {
   background: transparent !important;
+  color: var(--cor-texto);
   font-size: 1.05rem;
+  padding: 40px 64px !important;
 }
+.slidev-layout.cover, .slidev-layout.center { padding: 48px 64px !important; }
 
-.slidev-layout h1 { color: var(--cor-destaque); }
+.slidev-layout h1 {
+  color: var(--cor-texto);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin-bottom: var(--esp-4);
+}
+.slidev-layout h1 + p, .slidev-layout h1 + div { margin-top: 0; }
+.slidev-layout p, .slidev-layout li { color: var(--cor-texto); }
+.slidev-layout strong { color: var(--cor-texto); }
+.slidev-layout ul { margin-top: var(--esp-2); }
+.slidev-layout li { margin-bottom: var(--esp-1); }
 
+/* Sobretítulo de cada seção */
 .etiqueta {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--esp-2);
   font-family: 'JetBrains Mono', ui-monospace, monospace;
-  font-size: .72rem;
-  letter-spacing: .12em;
+  font-size: .7rem;
+  font-weight: 600;
+  letter-spacing: .14em;
   text-transform: uppercase;
-  color: var(--cor-destaque);
-  border: 1px solid var(--cor-borda);
-  border-radius: 999px;
-  padding: .2rem .7rem;
-  margin-bottom: .6rem;
+  color: var(--cor-azul);
+  margin-bottom: var(--esp-2);
+}
+.etiqueta::before {
+  content: '';
+  width: 24px;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
 }
 
-.grade-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem; align-items: center; }
-.grade-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-.grade-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .9rem; }
+/* ---------- Grids ---------- */
+.grade-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--esp-5); align-items: center; }
+.grade-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--esp-4); }
+.grade-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--esp-3); }
 .grade-2 > *, .grade-3 > *, .grade-4 > * { min-width: 0; }
 
+/* ---------- Blocos ---------- */
 .caixa {
-  padding: .75rem 1rem;
+  padding: var(--esp-3) var(--esp-4);
   border-radius: 12px;
   border: 1px solid var(--cor-borda);
-  background: var(--cor-cartao);
+  background: var(--cor-superficie);
 }
 
 .aviso {
-  border-left: 4px solid var(--cor-alerta);
-  padding: .5rem .9rem;
+  border-left: 3px solid var(--cor-ciano);
+  padding: var(--esp-2) var(--esp-3);
   font-size: .95rem;
+  background: color-mix(in srgb, var(--cor-ciano) 6%, transparent);
+  border-radius: 0 8px 8px 0;
 }
 
 .formula {
   font-family: 'JetBrains Mono', ui-monospace, monospace;
   font-size: .95rem;
+  color: var(--cor-texto);
 }
 
-table.dados { border-collapse: collapse; width: 100%; font-size: .95rem; }
-table.dados th { text-align: left; padding: .45rem .6rem; border-bottom: 2px solid var(--cor-borda); opacity: .8; }
-table.dados td { padding: .5rem .6rem; border-bottom: 1px solid var(--cor-borda); }
-table.dados .sim { color: var(--cor-ok); font-weight: 700; }
-table.dados .nao { color: var(--cor-alerta); font-weight: 700; }
+table.dados { border-collapse: collapse; width: 100%; font-size: .95rem; background: var(--cor-superficie); border-radius: 12px; overflow: hidden; box-shadow: 0 0 0 1px var(--cor-borda); }
+table.dados th { text-align: left; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; color: var(--cor-suave); padding: var(--esp-2) var(--esp-3); background: var(--cor-fundo-alt); border-bottom: 1px solid var(--cor-borda); }
+table.dados td { padding: 10px var(--esp-3); border-bottom: 1px solid var(--cor-borda); }
+table.dados tr:last-child td { border-bottom: 0; }
+table.dados .sim { color: var(--cor-turquesa); font-weight: 700; }
+table.dados .nao { color: var(--cor-moderada); font-weight: 700; }
 
-.destaque-magenta { color: var(--cor-alerta); font-weight: 700; }
-.destaque-ciano { color: var(--cor-destaque); font-weight: 700; }
+.destaque-ciano { color: var(--cor-azul); font-weight: 700; }
+.destaque-magenta { color: var(--cor-turquesa); font-weight: 700; }
+.destaque-neutro { color: var(--cor-suave); font-weight: 700; }
+.destaque-negativo { color: var(--cor-negativa); font-weight: 700; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---------- Primeira tela (hero) ---------- */
+.hero {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.hero .etiqueta { margin-bottom: var(--esp-4); }
+.hero .etiqueta::after { content: ''; width: 24px; height: 2px; border-radius: 2px; background: currentColor; }
+.slidev-layout .hero h1 {
+  font-size: 3.6rem;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+  margin-bottom: var(--esp-3);
+  color: var(--cor-texto);
+}
+.hero-sub { font-size: 1.3rem; line-height: 1.5; color: var(--cor-suave); max-width: 32ch; }
+.hero-linha { width: 64px; height: 3px; border-radius: 3px; margin: var(--esp-5) 0 var(--esp-4); background: linear-gradient(90deg, var(--cor-azul), var(--cor-turquesa)); }
+.hero-autor { font-size: .9rem; color: var(--cor-suave); }
+.hero-autor strong { color: var(--cor-texto); }
