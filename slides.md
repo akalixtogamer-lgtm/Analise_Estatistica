@@ -3,6 +3,7 @@ theme: default
 title: E-sports e saúde física
 lang: pt-BR
 colorSchema: auto
+routerMode: hash
 aspectRatio: 16/9
 transition: fade
 layout: cover
@@ -15,7 +16,7 @@ O que as pessoas dizem fazer é o que elas realmente fazem?
 
 <div class="mt-8 opacity-80">
 Probabilidade e Estatística · ADS · Faculdade Senac RJ<br>
-Autor: <strong>[seu nome]</strong>
+Autor: <strong>Luiz Wallace G.M</strong>
 </div>
 
 <!--
