@@ -10,17 +10,22 @@ layout: cover
 class: text-center
 ---
 
-<GradeLadrilhos />
-<FeixesLuz />
+<SimbolosFlutuantes />
+
+<div class="hero">
 
 <div class="etiqueta">Probabilidade e Estatística · ADS · Senac RJ</div>
 
 # <TextoEmbaralhado texto="E-sports e saúde física" />
 
-<div class="text-xl opacity-90 mt-2">O que os atletas dizem fazer é o que eles realmente fazem?</div>
+<div class="hero-sub">O que os atletas dizem fazer é o que eles realmente fazem?</div>
 
-<div class="mt-10 text-sm opacity-80">
+<div class="hero-linha" />
+
+<div class="hero-autor">
 Autor: <strong>Luiz Wallace G.M</strong>
+</div>
+
 </div>
 
 <div class="abs-br m-6 text-xs opacity-50">tecla d alterna o tema claro/escuro</div>
@@ -58,9 +63,9 @@ Autor: <strong>Luiz Wallace G.M</strong>
 <div class="opacity-80 mb-5">Base pública da Queensland University of Technology (Austrália), ligada ao artigo de Nicholson et al. (2024). Questionário online em 2022 e um aparelho de pulso (acelerômetro) usado por 7 dias.</div>
 
 <div class="grade-4">
-<NumeroAnimado :valor="796" rotulo="pessoas no estudo" cor="roxo" />
-<NumeroAnimado :valor="518" rotulo="com nível de atividade" cor="roxo" :atraso="0.15" />
-<NumeroAnimado :valor="470" rotulo="com tempo sentado" cor="roxo" :atraso="0.3" />
+<NumeroAnimado :valor="796" rotulo="pessoas no estudo" cor="ciano" />
+<NumeroAnimado :valor="518" rotulo="com nível de atividade" cor="ciano" :atraso="0.15" />
+<NumeroAnimado :valor="470" rotulo="com tempo sentado" cor="ciano" :atraso="0.3" />
 <NumeroAnimado :valor="18" rotulo="com acelerômetro" detalhe="dados que analisamos" cor="magenta" halo :atraso="0.45" />
 </div>
 
@@ -105,7 +110,7 @@ Autor: <strong>Luiz Wallace G.M</strong>
 <div>
 <Entrada>
 <div class="formula">P(Alta) = 318 ÷ 518 = <span class="destaque-ciano">0,614</span></div>
-<div class="formula mt-2">P(não Alta) = 1 − 0,614 = <span class="destaque-magenta">0,386</span></div>
+<div class="formula mt-2">P(não Alta) = 1 − 0,614 = <span class="destaque-neutro">0,386</span></div>
 <div class="formula mt-4">IC 95% = p ± 1,96 × √(p(1 − p) ÷ n)</div>
 <div class="mt-1">Intervalo de confiança: <strong>de 57% a 66%</strong></div>
 <div class="aviso mt-4">A amostra não foi sorteada (participou quem quis), então não representa todos os atletas.</div>
@@ -175,8 +180,8 @@ Cada clique sorteia pessoas entre as **518**. Quanto mais sorteios, mais a **fre
 <div>
 <Medidor :valor="72" rotulo="disseram mais do que o aparelho" detalhe="13 de 18 pessoas" />
 <Entrada :atraso="0.6">
-<div class="formula text-center mt-2">mediana: <span class="destaque-ciano">33,2</span> declarados × <span class="destaque-magenta">6,9</span> medidos (min/dia)</div>
-<div class="text-sm opacity-75 mt-3"><span class="destaque-ciano">Azul</span>: disse mais. <span class="destaque-magenta">Âmbar</span>: disse menos (5 pessoas). Não dá para dizer que todo mundo exagera.</div>
+<div class="formula text-center mt-2">mediana: <strong>33,2</strong> declarados × <strong>6,9</strong> medidos (min/dia)</div>
+<div class="text-sm opacity-75 mt-3"><span class="destaque-ciano">Azul</span>: disse mais. <span class="destaque-negativo">Coral</span>: disse menos (5 pessoas). Não dá para dizer que todo mundo exagera.</div>
 </Entrada>
 </div>
 </div>
@@ -320,8 +325,6 @@ A barra **"|"** se lê **"dado que"**. Escolha um grupo e veja a probabilidade m
 layout: center
 class: text-center
 ---
-
-<FeixesLuz />
 
 <div class="etiqueta">Conclusões</div>
 
