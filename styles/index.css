@@ -179,7 +179,19 @@ table.dados .nao { color: var(--cor-moderada); font-weight: 700; }
   max-width: 720px;
   margin: 0 auto;
 }
-.hero .etiqueta { margin-bottom: var(--esp-4); }
+.hero .etiqueta { margin-bottom: var(--esp-2); }
+.hero-siglas {
+  display: flex;
+  gap: var(--esp-5);
+  justify-content: center;
+  margin-bottom: var(--esp-4);
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  color: var(--cor-azul);
+}
+.hero-siglas .significado { font-size: 10px; }
 .hero .etiqueta::after { content: ''; width: 24px; height: 2px; border-radius: 2px; background: currentColor; }
 .slidev-layout .hero h1 {
   font-size: 3.6rem;
