@@ -361,7 +361,7 @@ Queensland University of Technology (2024). *Accelerometer and survey data for c
 </CartaoHolofote>
 </div>
 
-<div class="mt-12 text-center text-2xl font-bold"><MaquinaEscrever texto="Obrigado! Perguntas?" /></div>
+<div class="mt-12 text-center text-2xl font-bold"><MaquinaEscrever texto="Obrigado!" /></div>
 
 <!--
 [Integrante 3] Agradecer e abrir para perguntas.
