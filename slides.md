@@ -31,14 +31,14 @@ Autor: <strong>Luiz Wallace G.M</strong>
 <div class="abs-br m-6 text-xs opacity-50">tecla d alterna o tema claro/escuro</div>
 
 <!--
-[Integrante 1] Apresentar o grupo e o tema. Use as setas para avançar.
+Eu apresento o tema: vou comparar o que atletas de e-sports dizem fazer de atividade física com o que um aparelho mediu. (Use as setas para avançar.)
 -->
 
 ---
 
 <div class="etiqueta">O problema</div>
 
-# <TextoRevelado texto="O que queremos descobrir" />
+# <TextoRevelado texto="O que eu quero descobrir" />
 
 <div class="text-lg opacity-80 mb-6">Atletas de e-sports passam muitas horas sentados treinando. Será que eles se movimentam o suficiente?</div>
 
@@ -51,14 +51,14 @@ Autor: <strong>Luiz Wallace G.M</strong>
 </Entrada>
 
 <!--
-[Integrante 1] Uma pergunta para descrever, uma para comparar e uma para ver se duas coisas andam juntas.
+Eu fiz três perguntas: uma para descrever, uma para comparar e uma para ver se duas coisas andam juntas.
 -->
 
 ---
 
 <div class="etiqueta">Os dados</div>
 
-# <TextoRevelado texto="Nossos dados" />
+# <TextoRevelado texto="Meus dados" />
 
 <div class="opacity-80 mb-5">Base pública da Queensland University of Technology (Austrália), ligada ao artigo de Nicholson et al. (2024). Questionário online em 2022 e um aparelho de pulso (acelerômetro) usado por 7 dias.</div>
 
@@ -66,13 +66,13 @@ Autor: <strong>Luiz Wallace G.M</strong>
 <NumeroAnimado :valor="796" rotulo="pessoas no estudo" cor="ciano" />
 <NumeroAnimado :valor="518" rotulo="com nível de atividade" cor="ciano" :atraso="0.15" />
 <NumeroAnimado :valor="470" rotulo="com tempo sentado" cor="ciano" :atraso="0.3" />
-<NumeroAnimado :valor="18" rotulo="com acelerômetro" detalhe="dados que analisamos" cor="magenta" halo :atraso="0.45" />
+<NumeroAnimado :valor="18" rotulo="com acelerômetro" detalhe="dados que analisei" cor="magenta" halo :atraso="0.45" />
 </div>
 
-<div class="aviso mt-6">Só temos os dados de cada pessoa para os <strong>18</strong> que usaram o acelerômetro. Os números das 796 pessoas vêm do artigo.</div>
+<div class="aviso mt-6">Só tenho os dados de cada pessoa para os <strong>18</strong> que usaram o acelerômetro. Os números das 796 pessoas vêm do artigo.</div>
 
 <!--
-[Integrante 1] Cada análise tem um número diferente de pessoas.
+Eu destaco que cada análise tem um número diferente de pessoas.
 -->
 
 ---
@@ -85,15 +85,15 @@ Autor: <strong>Luiz Wallace G.M</strong>
 <div class="grade-2">
 <CartaoHolofote cor="ciano"><strong>0</strong> valores faltando e <strong>0</strong> linhas repetidas</CartaoHolofote>
 <CartaoHolofote cor="ciano"><strong>18</strong> participantes: o nº 5 foi excluído porque o arquivo do aparelho deu problema</CartaoHolofote>
-<CartaoHolofote cor="roxo"><strong>÷ 7</strong> o questionário estava em minutos por semana; viramos para minutos por dia</CartaoHolofote>
-<CartaoHolofote cor="magenta"><strong>1.457</strong> min/dia sentado: mais do que o dia tem (1.440). Mantivemos e testamos com e sem ele</CartaoHolofote>
+<CartaoHolofote cor="roxo"><strong>÷ 7</strong> o questionário estava em minutos por semana; converti para minutos por dia</CartaoHolofote>
+<CartaoHolofote cor="magenta"><strong>1.457</strong> min/dia sentado: mais do que o dia tem (1.440). Mantive e testei com e sem ele</CartaoHolofote>
 </div>
 </Entrada>
 
 <div class="mt-5 text-sm opacity-80"><strong>Tipos de variável:</strong> minutos e motivação são quantitativas contínuas; o nível de atividade (baixo, moderado, alto) é qualitativa ordinal.</div>
 
 <!--
-[Integrante 1] Tiramos nome e data de nascimento para proteger os participantes. Depois o Integrante 2 assume.
+Eu tirei nome e data de nascimento para proteger os participantes.
 -->
 
 ---
@@ -119,7 +119,7 @@ Autor: <strong>Luiz Wallace G.M</strong>
 </div>
 
 <!--
-[Integrante 2] Probabilidade, evento complementar e intervalo de confiança.
+Aqui eu mostro probabilidade, evento complementar e intervalo de confiança.
 -->
 
 ---
@@ -140,7 +140,7 @@ Cada clique sorteia pessoas entre as **518**. Quanto mais sorteios, mais a **fre
 </div>
 
 <!--
-[Integrante 2] Clique em "Sortear 100" algumas vezes e mostre a frequência chegando perto de 0,614.
+Eu clico em "Sortear 100" algumas vezes e mostro a frequência chegando perto de 0,614.
 -->
 
 ---
@@ -160,13 +160,13 @@ Cada clique sorteia pessoas entre as **518**. Quanto mais sorteios, mais a **fre
 
 - A **média ficou maior que a mediana** porque algumas pessoas disseram valores muito altos (uma chegou a 162,9 min/dia)
 - O **desvio-padrão** foi 40,5: as pessoas variam muito entre si
-- Por isso usamos a **mediana**, que não é puxada por valores extremos
+- Por isso usei a **mediana**, que não é puxada por valores extremos
 
 </div>
 </Entrada>
 
 <!--
-[Integrante 2] Mediana é o valor do meio. Desvio-padrão mostra o quanto os valores variam.
+Eu explico: mediana é o valor do meio; desvio-padrão mostra o quanto os valores variam.
 -->
 
 ---
@@ -187,7 +187,7 @@ Cada clique sorteia pessoas entre as **518**. Quanto mais sorteios, mais a **fre
 </div>
 
 <!--
-[Integrante 2] Cada barra é uma pessoa.
+Eu mostro que cada barra é uma pessoa.
 -->
 
 ---
@@ -203,11 +203,11 @@ Cada clique sorteia pessoas entre as **518**. Quanto mais sorteios, mais a **fre
 
 **H₀:** questionário e aparelho **não** diferem<br>
 **H₁:** questionário e aparelho diferem<br>
-**α = 0,05:** se p ≤ 0,05, rejeitamos H₀
+**α = 0,05:** se p ≤ 0,05, rejeito H₀
 
 </CartaoHolofote>
 
-<div class="text-sm opacity-80 mt-4">Usamos Wilcoxon porque os dados são <strong>pareados</strong> (a mesma pessoa medida de dois jeitos) e <strong>não são normais</strong>.</div>
+<div class="text-sm opacity-80 mt-4">Usei Wilcoxon porque os dados são <strong>pareados</strong> (a mesma pessoa medida de dois jeitos) e <strong>não são normais</strong>.</div>
 
 </div>
 <div>
@@ -228,7 +228,7 @@ Cada clique sorteia pessoas entre as **518**. Quanto mais sorteios, mais a **fre
 </div>
 
 <!--
-[Integrante 2] Cada clique mostra uma linha da tabela. O p-valor é a chance de ver uma diferença desse tamanho se H0 fosse verdadeira.
+A cada clique eu mostro uma linha da tabela. Eu explico que o p-valor é a chance de ver uma diferença desse tamanho se H0 fosse verdadeira.
 -->
 
 ---
@@ -253,7 +253,7 @@ Cada clique sorteia pessoas entre as **518**. Quanto mais sorteios, mais a **fre
 </div>
 
 <!--
-[Integrante 3] rs vai de -1 a +1. Não sabemos se a motivação faz a pessoa se mexer mais ou o contrário.
+Eu explico que rs vai de -1 a +1. Não sei se a motivação faz a pessoa se mexer mais ou o contrário.
 -->
 
 ---
@@ -276,17 +276,17 @@ A barra **"|"** se lê **"dado que"**. Escolha um grupo e veja a probabilidade m
 </div>
 
 <!--
-[Integrante 3] Clique em cada botão: P(S) = 0,72; P(S | Alta) = 0,85; P(S | não Alta) = 0,40.
+Eu clico em cada botão: P(S) = 0,72; P(S | Alta) = 0,85; P(S | não Alta) = 0,40.
 -->
 
 ---
 
 <div class="etiqueta">Conferência</div>
 
-# <TextoRevelado texto="Nossos cálculos batem com o artigo" />
+# <TextoRevelado texto="Meus cálculos batem com o artigo" />
 
 <table class="dados mt-4">
-<thead><tr><th>Resultado</th><th>Artigo</th><th>Nosso cálculo</th></tr></thead>
+<thead><tr><th>Resultado</th><th>Artigo</th><th>Meu cálculo</th></tr></thead>
 <tbody>
 <tr v-click><td>Participantes com acelerômetro</td><td>18</td><td class="sim">18</td></tr>
 <tr v-click><td>Mediana da atividade (questionário × aparelho)</td><td>33,2 × 6,9</td><td class="sim">33,2 × 6,9</td></tr>
@@ -296,10 +296,10 @@ A barra **"|"** se lê **"dado que"**. Escolha um grupo e veja a probabilidade m
 </tbody>
 </table>
 
-<div class="mt-5 opacity-80">Refizemos as contas no Google Colab com os dados públicos e chegamos aos mesmos resultados.</div>
+<div class="mt-5 opacity-80">Refiz as contas no Google Colab com os dados públicos e cheguei aos mesmos resultados.</div>
 
 <!--
-[Integrante 3] Mostrar que conferimos o artigo com o nosso próprio código.
+Eu mostro que conferi o artigo com o meu próprio código.
 -->
 
 ---
@@ -318,7 +318,7 @@ A barra **"|"** se lê **"dado que"**. Escolha um grupo e veja a probabilidade m
 </Entrada>
 
 <!--
-[Integrante 3] Ler as limitações.
+Eu leio as limitações.
 -->
 
 ---
@@ -339,7 +339,7 @@ class: text-center
 </Entrada>
 
 <!--
-[Integrante 3] Responder as três perguntas.
+Eu respondo as três perguntas.
 -->
 
 ---
@@ -364,5 +364,5 @@ Queensland University of Technology (2024). *Accelerometer and survey data for c
 <div class="mt-12 text-center text-2xl font-bold"><MaquinaEscrever texto="Obrigado!" /></div>
 
 <!--
-[Integrante 3] Agradecer e abrir para perguntas.
+Eu agradeço a atenção.
 -->

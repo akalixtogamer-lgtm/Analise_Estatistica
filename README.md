@@ -6,7 +6,7 @@ Apresentação do trabalho de Probabilidade e Estatística (ADS, Faculdade Senac
 
 ## Sobre o trabalho
 
-Comparamos a atividade física que os participantes declararam em um questionário (IPAQ) com a atividade medida por um acelerômetro de pulso. Usamos estatística descritiva, probabilidade, teste de Wilcoxon e correlação de Spearman.
+Comparo a atividade física que os participantes declararam em um questionário (IPAQ) com a atividade medida por um acelerômetro de pulso. Uso estatística descritiva, probabilidade, teste de Wilcoxon e correlação de Spearman.
 
 ## Fonte dos dados
 
