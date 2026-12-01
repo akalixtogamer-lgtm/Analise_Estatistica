@@ -1,35 +1,40 @@
 import { onBeforeUnmount, onMounted, ref } from 'vue'
 
-/** Cores dos gráficos: a paleta original do site (azul, âmbar e verde), no tema claro e no escuro. */
+/** Cores dos gráficos (Scientific Editorial + Data Intelligence), no tema claro e no escuro. */
 export interface Tema {
   escuro: boolean
   texto: string
   suave: string
   grade: string
+  superficie: string
+  // linguagem cromática dos dados
+  alta: string
+  moderada: string
+  baixa: string
+  positiva: string
+  negativa: string
+  neutra: string
+  // apoio
   azul: string
-  laranja: string
-  verde: string
-  cinza: string
-  // apelidos usados pelos componentes
-  ciano: string
-  magenta: string
+  turquesa: string
   roxo: string
-  ambar: string
+  ciano: string
 }
 
 export function montarTema(escuro: boolean): Tema {
-  const azul = escuro ? '#60a5fa' : '#2563eb'
-  const laranja = escuro ? '#fbbf24' : '#d97706'
-  const verde = escuro ? '#34d399' : '#059669'
-  const cinza = escuro ? '#9ca3af' : '#6b7280'
-  return {
-    escuro,
-    texto: escuro ? '#e5e7eb' : '#1f2937',
-    suave: cinza,
-    grade: escuro ? 'rgba(229,231,235,0.15)' : 'rgba(31,41,55,0.12)',
-    azul, laranja, verde, cinza,
-    ciano: azul, magenta: laranja, roxo: verde, ambar: laranja,
-  }
+  return escuro
+    ? {
+        escuro, texto: '#F1F5F9', suave: '#A3B3C7', grade: 'rgba(163,179,199,0.16)', superficie: '#1B293B',
+        alta: '#2DD4BF', moderada: '#FBBF24', baixa: '#94A3B8',
+        positiva: '#60A5FA', negativa: '#F87171', neutra: '#94A3B8',
+        azul: '#60A5FA', turquesa: '#2DD4BF', roxo: '#A78BFA', ciano: '#22D3EE',
+      }
+    : {
+        escuro, texto: '#16324F', suave: '#64748B', grade: 'rgba(22,50,79,0.10)', superficie: '#FFFFFF',
+        alta: '#0D9488', moderada: '#D97706', baixa: '#64748B',
+        positiva: '#2563EB', negativa: '#DC6B65', neutra: '#64748B',
+        azul: '#2563EB', turquesa: '#0D9488', roxo: '#7C3AED', ciano: '#0891B2',
+      }
 }
 
 /** Acompanha a classe `dark` do <html> (o Slidev alterna com a tecla "d"). */
