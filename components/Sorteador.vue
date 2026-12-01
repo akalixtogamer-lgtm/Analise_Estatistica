@@ -40,10 +40,10 @@ const fmt = (v: number) => v.toLocaleString('pt-BR', { minimumFractionDigits: 3,
 <template>
   <div class="kx-sorteador">
     <div class="botoes">
-      <button @click="sortear(1)">Sortear 1</button>
-      <button @click="sortear(10)">Sortear 10</button>
-      <button @click="sortear(100)">Sortear 100</button>
-      <button class="zerar" @click="zerar">Zerar</button>
+      <BotaoMagnetico @click="sortear(1)">Sortear 1</BotaoMagnetico>
+      <BotaoMagnetico @click="sortear(10)">Sortear 10</BotaoMagnetico>
+      <BotaoMagnetico @click="sortear(100)">Sortear 100</BotaoMagnetico>
+      <BotaoMagnetico class="zerar" @click="zerar">Zerar</BotaoMagnetico>
     </div>
 
     <div class="placar">
@@ -77,7 +77,7 @@ button {
   cursor: pointer;
   transition: box-shadow .2s, transform .2s;
 }
-button:hover { box-shadow: 0 0 18px var(--kx-magenta); transform: translateY(-1px); }
+button:hover { box-shadow: 0 0 14px color-mix(in srgb, var(--kx-ciano) 45%, transparent); }
 button:focus-visible { outline: 2px solid var(--kx-ciano); outline-offset: 2px; }
 .zerar { border-color: var(--kx-borda); background: transparent; color: var(--kx-text-muted); }
 .placar { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; }

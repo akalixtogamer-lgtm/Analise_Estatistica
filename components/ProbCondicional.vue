@@ -17,9 +17,9 @@ const notacao = computed(() => ({ todos: 'P(S)', alta: 'P(S | Alta)', naoAlta: '
 <template>
   <div class="kx-condicional">
     <div class="botoes" role="group" aria-label="Escolher o grupo">
-      <button :class="{ ativo: filtro === 'todos' }" @click="filtro = 'todos'">Todos (18)</button>
-      <button :class="{ ativo: filtro === 'alta' }" @click="filtro = 'alta'">Nível Alto (13)</button>
-      <button :class="{ ativo: filtro === 'naoAlta' }" @click="filtro = 'naoAlta'">Não Alto (5)</button>
+      <BotaoMagnetico :class="{ ativo: filtro === 'todos' }" @click="filtro = 'todos'">Todos (18)</BotaoMagnetico>
+      <BotaoMagnetico :class="{ ativo: filtro === 'alta' }" @click="filtro = 'alta'">Nível Alto (13)</BotaoMagnetico>
+      <BotaoMagnetico :class="{ ativo: filtro === 'naoAlta' }" @click="filtro = 'naoAlta'">Não Alto (5)</BotaoMagnetico>
     </div>
 
     <div class="pontos">

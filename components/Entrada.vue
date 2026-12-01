@@ -4,13 +4,21 @@ import { onSlideEnter } from '@slidev/client'
 import { gsap } from 'gsap'
 import { reduzirMovimento } from '../composables/useTema'
 
-// Faz os filhos diretos entrarem em sequência (fade + subida suave) sempre que o slide aparece.
-const props = withDefaults(defineProps<{ atraso?: number }>(), { atraso: 0 })
+// Faz os itens entrarem em sequência sempre que o slide aparece.
+// efeito "subir": aparece subindo; efeito "escala": cresce com um leve quique (Scale Reveal do Kalixto Creative Lab).
+const props = withDefaults(defineProps<{ atraso?: number; efeito?: 'subir' | 'escala' }>(), { atraso: 0, efeito: 'subir' })
 const raiz = ref<HTMLElement>()
 
 function animar() {
   if (reduzirMovimento() || !raiz.value) return
-  gsap.fromTo(raiz.value.children, { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, delay: props.atraso, stagger: 0.15, ease: 'power3.out' })
+  // se houver um único bloco (ex.: uma grade), anima os itens de dentro dele
+  let itens = Array.from(raiz.value.children)
+  if (itens.length === 1 && itens[0].children.length > 1) itens = Array.from(itens[0].children)
+  const inicio = props.efeito === 'escala' ? { scale: 0.6, opacity: 0 } : { y: 20, opacity: 0 }
+  const fim = props.efeito === 'escala'
+    ? { scale: 1, opacity: 1, duration: 0.7, ease: 'back.out(1.6)' }
+    : { y: 0, opacity: 1, duration: 0.6, ease: 'power3.out' }
+  gsap.fromTo(itens, inicio, { ...fim, delay: props.atraso, stagger: 0.12 })
 }
 
 onMounted(animar)
