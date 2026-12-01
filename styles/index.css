@@ -1,0 +1,30 @@
+:root {
+  --cor-destaque: #2563eb;
+  --cor-alerta: #d97706;
+  --cor-ok: #059669;
+  --cor-borda: rgba(31, 41, 55, 0.15);
+  --cor-cartao: rgba(37, 99, 235, 0.06);
+}
+
+.dark {
+  --cor-destaque: #60a5fa;
+  --cor-alerta: #fbbf24;
+  --cor-ok: #34d399;
+  --cor-borda: rgba(229, 231, 235, 0.2);
+  --cor-cartao: rgba(96, 165, 250, 0.1);
+}
+
+.slidev-layout h1 { color: var(--cor-destaque); }
+.slidev-layout { font-size: 1.05rem; }
+
+.grade-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem; align-items: center; }
+.grade-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.grade-2 > *, .grade-3 > * { min-width: 0; }
+
+.caixa { padding: .75rem 1rem; border-radius: 12px; border: 1px solid var(--cor-borda); background: var(--cor-cartao); }
+.aviso { border-left: 4px solid var(--cor-alerta); padding: .5rem .9rem; font-size: .95rem; }
+
+table.dados { border-collapse: collapse; width: 100%; font-size: .95rem; }
+table.dados th, table.dados td { padding: .4rem .6rem; border-bottom: 1px solid var(--cor-borda); text-align: left; }
+table.dados .sim { color: var(--cor-ok); font-weight: 700; }
+table.dados .nao { color: var(--cor-alerta); font-weight: 700; }
