@@ -14,7 +14,9 @@ class: text-center
 
 <div class="hero">
 
-<div class="etiqueta">Probabilidade e Estatística · ADS · Senac RJ</div>
+<div class="etiqueta">Probabilidade e Estatística</div>
+
+<div class="hero-siglas"><Sigla bloco s="ADS" t="Análise e Desenvolvimento de Sistemas" /><Sigla bloco s="Senac RJ" t="Serviço Nacional de Aprendizagem Comercial do Rio de Janeiro" /></div>
 
 # <TextoEmbaralhado texto="E-sports e saúde física" />
 
@@ -111,7 +113,7 @@ Eu tirei nome e data de nascimento para proteger os participantes.
 <Entrada>
 <div class="formula">P(Alta) = 318 ÷ 518 = <span class="destaque-ciano">0,614</span></div>
 <div class="formula mt-2">P(não Alta) = 1 − 0,614 = <span class="destaque-neutro">0,386</span></div>
-<div class="formula mt-4">IC 95% = p ± 1,96 × √(p(1 − p) ÷ n)</div>
+<div class="formula mt-4"><Sigla s="IC" t="intervalo de confiança" /> 95% = p ± 1,96 × √(p(1 − p) ÷ n)</div>
 <div class="mt-1">Intervalo de confiança: <strong>de 57% a 66%</strong></div>
 <div class="aviso mt-4">A amostra não foi sorteada (participou quem quis), então não representa todos os atletas.</div>
 </Entrada>
@@ -201,9 +203,9 @@ Eu mostro que cada barra é uma pessoa.
 
 <CartaoHolofote cor="roxo">
 
-**H₀:** questionário e aparelho **não** diferem<br>
-**H₁:** questionário e aparelho diferem<br>
-**α = 0,05:** se p ≤ 0,05, rejeito H₀
+<strong><Sigla s="H₀" t="hipótese nula" />:</strong> questionário e aparelho **não** diferem<br>
+<strong><Sigla s="H₁" t="hipótese alternativa" />:</strong> questionário e aparelho diferem<br>
+<strong><Sigla s="α" t="nível de significância" /> = 0,05:</strong> se p ≤ 0,05, rejeito H₀
 
 </CartaoHolofote>
 
@@ -215,7 +217,7 @@ Eu mostro que cada barra é uma pessoa.
 <table class="dados">
 <thead><tr><th>Medida (n = 18)</th><th>p</th><th>Decisão</th></tr></thead>
 <tbody>
-<tr v-click><td>MET-min por semana</td><td>&lt; 0,001</td><td class="sim">rejeita H₀</td></tr>
+<tr v-click><td><Sigla s="MET-min" t="equivalente metabólico × minutos" /> por semana</td><td>&lt; 0,001</td><td class="sim">rejeita H₀</td></tr>
 <tr v-click><td>Atividade moderada a vigorosa</td><td>0,018</td><td class="sim">rejeita H₀</td></tr>
 <tr v-click><td>Tempo sentado</td><td>0,196</td><td class="nao">não rejeita H₀</td></tr>
 <tr v-click><td>Atividade leve</td><td>0,653</td><td class="nao">não rejeita H₀</td></tr>
@@ -240,16 +242,17 @@ A cada clique eu mostro uma linha da tabela. Eu explico que o p-valor é a chanc
 <div class="grade-2">
 <div>
 <GraficoRai />
-<div class="text-center text-xs opacity-60">mediana do RAI por nível · números do artigo</div>
+<div class="text-center text-xs opacity-60">mediana do <Sigla s="RAI" t="índice de autonomia relativa" /> por nível · números do artigo</div>
 </div>
 <div>
 <GraficoSpearman />
+<div class="text-center text-xs opacity-60">motivação × <Sigla s="MET-min" t="equivalente metabólico × minutos" /> por semana medidos pelo aparelho</div>
 </div>
 </div>
 
 <div class="grade-2 mt-2">
 <NumeroAnimado :valor="0.52" :casas="2" rotulo="correlação de Spearman (rs)" halo detalhe="p = 0,026 · positiva e moderada (n = 18)" cor="ciano" />
-<div class="aviso">O <strong>RAI</strong> mede a motivação: quanto maior, mais a pessoa se exercita porque gosta. <strong>Correlação não é causa.</strong></div>
+<div class="aviso">O <strong><Sigla s="RAI" t="índice de autonomia relativa" /></strong> mede a motivação: quanto maior, mais a pessoa se exercita porque gosta. <strong>Correlação não é causa.</strong></div>
 </div>
 
 <!--
@@ -292,7 +295,7 @@ Eu clico em cada botão: P(S) = 0,72; P(S | Alta) = 0,85; P(S | não Alta) = 0,4
 <tr v-click><td>Mediana da atividade (questionário × aparelho)</td><td>33,2 × 6,9</td><td class="sim">33,2 × 6,9</td></tr>
 <tr v-click><td>p do Wilcoxon (atividade moderada a vigorosa)</td><td>0,02</td><td class="sim">0,018</td></tr>
 <tr v-click><td>p do Wilcoxon (tempo sentado)</td><td>0,19</td><td class="sim">0,196</td></tr>
-<tr v-click><td>Correlação motivação × atividade (rs)</td><td>0,52</td><td class="sim">0,52</td></tr>
+<tr v-click><td>Correlação motivação × atividade (<Sigla s="rs" t="coeficiente de Spearman" />)</td><td>0,52</td><td class="sim">0,52</td></tr>
 </tbody>
 </table>
 
@@ -333,8 +336,8 @@ class: text-center
 <Entrada efeito="escala">
 <div class="grade-3 mt-6 text-left">
 <CartaoHolofote cor="ciano"><strong>Descrição</strong><br>61,4% disseram ser muito ativos, e ficam cerca de 10 horas por dia sentados (mediana).</CartaoHolofote>
-<CartaoHolofote cor="roxo"><strong>Comparação</strong><br>O questionário mostrou mais atividade do que o aparelho (MET: p &lt; 0,001), mas 5 de 18 disseram menos.</CartaoHolofote>
-<CartaoHolofote cor="magenta"><strong>Associação</strong><br>Mais motivação anda junto com mais atividade (rs = 0,52), mas isso não prova causa.</CartaoHolofote>
+<CartaoHolofote cor="roxo"><strong>Comparação</strong><br>O questionário mostrou mais atividade do que o aparelho (<Sigla s="MET" t="equivalente metabólico" />: p &lt; 0,001), mas 5 de 18 disseram menos.</CartaoHolofote>
+<CartaoHolofote cor="magenta"><strong>Associação</strong><br>Mais motivação anda junto com mais atividade (<Sigla lado="direita" s="rs" t="coeficiente de Spearman" /> = 0,52), mas isso não prova causa.</CartaoHolofote>
 </div>
 </Entrada>
 
